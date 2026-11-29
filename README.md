@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Brianne Gardner’s Top Picks for Nov. 27, 2026](https://www.bnnbloomberg.ca/markets/2026/11/27/brianne-gardners-top-picks-for-nov-27-2026/)
-- [Nvidia Stock Wavers On Headline Risks From Huang Testimony, Asia Sales](https://www.investors.com/news/technology/nvidia-stock-jensen-huang-testimony/)
-- [Psychedelics: Are We Repeating Timothy Leary’s Mistakes?](https://www.psychologytoday.com/us/blog/addiction-outlook/202611/psychedelics-are-we-repeating-timothy-learys-mistakes)
-- [MP’s irrigated area crosses 60 lakh hectares, 20 lakh hectares added in last two-and-a-half years: CM](https://www.lokmattimes.com/national/mps-irrigated-area-crosses-60-lakh-hectares-20-lakh-hectares-added-in-last-two-and-a-half-years-cm-a001-w02/)
-- [17 films to see before New Year’s, from Oscar-bait to blockbusters](https://newspub.live/lifestyle/17-films-to-see-before-new-years-from-oscar-bait-to-blockbusters/)
+- [Binance founder suggests security complacency before $6.3bn hack](https://www.thenationalnews.com/future/technology/2026/11/28/binance-changpeng-zhao-blockchain-week-netflix-the-altruists/)
+- [Israel, US Military Integrate AI Into Cyber Defence Exercise For First Time](https://www.ndtv.com/world-news/israel-us-military-integrate-ai-into-cyber-defence-exercise-for-first-time-12390351)
+- [Surender Nada and Jaideep Dahiya to bolster Sonipat Stars in KCL Season 2](https://www.lokmattimes.com/other-sports/surender-nada-and-jaideep-dahiya-to-bolster-sonipat-stars-in-kcl-season-2-a001-w01/)
+- [Naveen Goyat and Anup Kumar form formidable combination for Kurukshetra Knights at KCL Season 2](https://www.lokmattimes.com/other-sports/naveen-goyat-and-anup-kumar-form-formidable-combination-for-kurukshetra-knights-at-kcl-season-2-a001-w01/)
+- [Formula 1: Antonelli and Russell Secure Mercedes Sweep in FP3 at Qatar Grand Prix](https://www.lokmattimes.com/other-sports/formula-1-antonelli-and-russell-secure-mercedes-sweep-in-fp3-at-qatar-grand-prix-a001-w02/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
