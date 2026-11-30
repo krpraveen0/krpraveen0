@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Binance founder suggests security complacency before $6.3bn hack](https://www.thenationalnews.com/future/technology/2026/11/28/binance-changpeng-zhao-blockchain-week-netflix-the-altruists/)
-- [Israel, US Military Integrate AI Into Cyber Defence Exercise For First Time](https://www.ndtv.com/world-news/israel-us-military-integrate-ai-into-cyber-defence-exercise-for-first-time-12390351)
-- [Surender Nada and Jaideep Dahiya to bolster Sonipat Stars in KCL Season 2](https://www.lokmattimes.com/other-sports/surender-nada-and-jaideep-dahiya-to-bolster-sonipat-stars-in-kcl-season-2-a001-w01/)
-- [Naveen Goyat and Anup Kumar form formidable combination for Kurukshetra Knights at KCL Season 2](https://www.lokmattimes.com/other-sports/naveen-goyat-and-anup-kumar-form-formidable-combination-for-kurukshetra-knights-at-kcl-season-2-a001-w01/)
-- [Formula 1: Antonelli and Russell Secure Mercedes Sweep in FP3 at Qatar Grand Prix](https://www.lokmattimes.com/other-sports/formula-1-antonelli-and-russell-secure-mercedes-sweep-in-fp3-at-qatar-grand-prix-a001-w02/)
+- [Asus may bring back 8GB RAM as rising memory prices hit budget PCs](https://www.techedt.com/asus-may-bring-back-8gb-ram-as-rising-memory-prices-hit-budget-pcs)
+- [U.S. to tighten controls if chips reached China, Hassett says](https://triblive.com/news/world/u-s-to-tighten-controls-if-chips-reached-china-hassett-says/)
+- [Face the Nation: Fitzpatrick, Cohen, McDonagh](https://www.cbsnews.com/video/face-the-nation-fitzpatrick-cohen-mcdonagh/)
+- [Newsletter platforms face growth test as AI, competition intensify](https://seekingalpha.com/news/4677143-newsletter-platforms-face-growth-test-as-ai-competition-intensify?feed_item_type=news)
+- [Building Smarter Construction Sites with IoT, RFID, BLE, UWB and AI](https://dev.to/ozioma_preciousezeilo_7a/building-smarter-construction-sites-with-iot-rfid-ble-uwb-and-ai-4gle)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
