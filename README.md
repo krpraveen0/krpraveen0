@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Asus may bring back 8GB RAM as rising memory prices hit budget PCs](https://www.techedt.com/asus-may-bring-back-8gb-ram-as-rising-memory-prices-hit-budget-pcs)
-- [U.S. to tighten controls if chips reached China, Hassett says](https://triblive.com/news/world/u-s-to-tighten-controls-if-chips-reached-china-hassett-says/)
-- [Face the Nation: Fitzpatrick, Cohen, McDonagh](https://www.cbsnews.com/video/face-the-nation-fitzpatrick-cohen-mcdonagh/)
-- [Newsletter platforms face growth test as AI, competition intensify](https://seekingalpha.com/news/4677143-newsletter-platforms-face-growth-test-as-ai-competition-intensify?feed_item_type=news)
-- [Building Smarter Construction Sites with IoT, RFID, BLE, UWB and AI](https://dev.to/ozioma_preciousezeilo_7a/building-smarter-construction-sites-with-iot-rfid-ble-uwb-and-ai-4gle)
+- [Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline](https://wtop.com/world/2026/11/canada-detects-a-suspected-ai-assisted-cyberattack-on-its-networks-and-warns-some-online-services-may-be-taken-offline/)
+- [ICAC Commissioner Woo Ying-ming vows to step up global graft fight upon ICAC's re-election as IAACA President](https://www.prnewswire.com/news-releases/icac-commissioner-woo-ying-ming-vows-to-step-up-global-graft-fight-upon-icacs-re-election-as-iaaca-president-302953264.html)
+- [ICAC Commissioner Woo Ying-ming vows to step up global graft fight upon ICAC’s re-election as IAACA President](https://nynewsly.com/icac-commissioner-woo-ying-ming-vows-to-step-up-global-graft-fight-upon-icacs-re-election-as-iaaca-president/70107/)
+- [ICAC Commissioner Woo Ying-ming vows to step up global graft fight upon ICAC’s re-election as IAACA President](https://nynewscast.com/icac-commissioner-woo-ying-ming-vows-to-step-up-global-graft-fight-upon-icacs-re-election-as-iaaca-president-312837/)
+- [Historic injustice: Hemant Soren opposes delimitation, flags threat to tribal and Dalit representation](https://www.lokmattimes.com/national/historic-injustice-hemant-soren-opposes-delimitation-flags-threat-to-tribal-and-dalit-representation-a001-w02/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
