@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline](https://wtop.com/world/2026/11/canada-detects-a-suspected-ai-assisted-cyberattack-on-its-networks-and-warns-some-online-services-may-be-taken-offline/)
-- [ICAC Commissioner Woo Ying-ming vows to step up global graft fight upon ICAC's re-election as IAACA President](https://www.prnewswire.com/news-releases/icac-commissioner-woo-ying-ming-vows-to-step-up-global-graft-fight-upon-icacs-re-election-as-iaaca-president-302953264.html)
-- [ICAC Commissioner Woo Ying-ming vows to step up global graft fight upon ICAC’s re-election as IAACA President](https://nynewsly.com/icac-commissioner-woo-ying-ming-vows-to-step-up-global-graft-fight-upon-icacs-re-election-as-iaaca-president/70107/)
-- [ICAC Commissioner Woo Ying-ming vows to step up global graft fight upon ICAC’s re-election as IAACA President](https://nynewscast.com/icac-commissioner-woo-ying-ming-vows-to-step-up-global-graft-fight-upon-icacs-re-election-as-iaaca-president-312837/)
-- [Historic injustice: Hemant Soren opposes delimitation, flags threat to tribal and Dalit representation](https://www.lokmattimes.com/national/historic-injustice-hemant-soren-opposes-delimitation-flags-threat-to-tribal-and-dalit-representation-a001-w02/)
+- [Thales Alenia Space, Cisco announce orbit AI partnership](https://www.thestar.com.my/tech/tech-news/2026/12/02/thales-alenia-space-cisco-announce-orbit-ai-partnership)
+- [Iran says attacks on data centers would threaten a Great Depression. Experts disagree](https://www.egyptindependent.com/iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disagree/)
+- [AP Business SummaryBrief at 3:08 a.m. EST](https://www.rutlandherald.com/news/business/ap-business-summarybrief-at-3-08-a-m-est/article_8ec48a22-338f-5cbe-96f0-d3cc441e2a14.html)
+- [🗞️ LALIGA's super Wednesday on jam-packed front pages](https://onefootball.com/en/news/laligas-super-wednesday-on-jam-packed-front-pages-43881116)
+- [🗞️ LALIGA's super Wednesday on jam-packed front pages](https://sports.yahoo.com/soccer/articles/laligas-super-wednesday-jam-packed-080800104.html)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
