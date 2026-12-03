@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Thales Alenia Space, Cisco announce orbit AI partnership](https://www.thestar.com.my/tech/tech-news/2026/12/02/thales-alenia-space-cisco-announce-orbit-ai-partnership)
-- [Iran says attacks on data centers would threaten a Great Depression. Experts disagree](https://www.egyptindependent.com/iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disagree/)
-- [AP Business SummaryBrief at 3:08 a.m. EST](https://www.rutlandherald.com/news/business/ap-business-summarybrief-at-3-08-a-m-est/article_8ec48a22-338f-5cbe-96f0-d3cc441e2a14.html)
-- [🗞️ LALIGA's super Wednesday on jam-packed front pages](https://onefootball.com/en/news/laligas-super-wednesday-on-jam-packed-front-pages-43881116)
-- [🗞️ LALIGA's super Wednesday on jam-packed front pages](https://sports.yahoo.com/soccer/articles/laligas-super-wednesday-jam-packed-080800104.html)
+- [Dollar General Corporation Reports Third Quarter 2026 Results](https://www.financialcontent.com/article/bizwire-2026-12-3-dollar-general-corporation-reports-third-quarter-2026-results)
+- [Anthropic To Open AI Lab In India, Focus On Public Services, Health And Agriculture](https://www.outlookindia.com/national/anthropic-to-open-ai-lab-in-india-focus-on-public-services-health-and-agriculture)
+- ['तुमचं बँक खाते, पासवर्ड, गोपनीय माहिती आता सुरक्षित नाही', क्लाउडफ्लेअरच्या सीईओंनी वाढवली सगळ्यांची चिंता](https://www.lokmat.com/photos/tech/your-bank-account-password-are-no-longer-safe-cloudflare-ceo-raises-everyones-concerns-warning-from-google-and-others-a571/)
+- [UPSC Insights SECURE SYNOPSIS : 2 December 2026](https://www.insightsonindia.com/2026/12/03/upsc-insights-secure-synopsis-2-december-2026/)
+- [Peninsular Malaysia should learn from Sarawak's racial harmony, says Anwar](https://www.nst.com.my/news/nation/2026/12/1591716/peninsular-malaysia-should-learn-sarawaks-racial-harmony-says-anwar)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
