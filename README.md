@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Dollar General Corporation Reports Third Quarter 2026 Results](https://www.financialcontent.com/article/bizwire-2026-12-3-dollar-general-corporation-reports-third-quarter-2026-results)
-- [Anthropic To Open AI Lab In India, Focus On Public Services, Health And Agriculture](https://www.outlookindia.com/national/anthropic-to-open-ai-lab-in-india-focus-on-public-services-health-and-agriculture)
-- ['तुमचं बँक खाते, पासवर्ड, गोपनीय माहिती आता सुरक्षित नाही', क्लाउडफ्लेअरच्या सीईओंनी वाढवली सगळ्यांची चिंता](https://www.lokmat.com/photos/tech/your-bank-account-password-are-no-longer-safe-cloudflare-ceo-raises-everyones-concerns-warning-from-google-and-others-a571/)
-- [UPSC Insights SECURE SYNOPSIS : 2 December 2026](https://www.insightsonindia.com/2026/12/03/upsc-insights-secure-synopsis-2-december-2026/)
-- [Peninsular Malaysia should learn from Sarawak's racial harmony, says Anwar](https://www.nst.com.my/news/nation/2026/12/1591716/peninsular-malaysia-should-learn-sarawaks-racial-harmony-says-anwar)
+- [What a cybersecurity expert is doing to prepare for a digital doomsday](https://www.nzherald.co.nz/business/what-a-cybersecurity-expert-is-doing-to-prepare-for-a-digital-doomsday/premium/TUUSDACCMFCM3IYQWPOJ53V5MU/)
+- [Eisenkot poised to oust Netanyahu as Israeli PM](https://www.thesaturdaypaper.com.au/world/2026/12/04/eisenkot-poised-oust-netanyahu-israeli-pm)
+- [Promoting digitalisation and attracting private capital in Mekong Subregion cooperation](https://en.nhandan.vn/promoting-digitalisation-and-attracting-private-capital-in-mekong-subregion-cooperation-post169961.html)
+- [OpenAI rolls out its always-on agent, Dots, to more users](https://www.thestar.com.my/tech/tech-news/2026/12/04/openai-rolls-out-its-always-on-agent-dots-to-more-users)
+- [Year Ender 2026: AI समिट से भारत को मिले 20 हजार नए GPU, 250 अरब डॉलर का निवेश और स्वदेशी AI मॉडल की सौगात](https://navbharatlive.com/technology/year-ender-2026-india-gains-20000-new-gpus-250-billion-in-investments-ai-summit-srs13)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
