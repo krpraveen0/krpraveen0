@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [What a cybersecurity expert is doing to prepare for a digital doomsday](https://www.nzherald.co.nz/business/what-a-cybersecurity-expert-is-doing-to-prepare-for-a-digital-doomsday/premium/TUUSDACCMFCM3IYQWPOJ53V5MU/)
-- [Eisenkot poised to oust Netanyahu as Israeli PM](https://www.thesaturdaypaper.com.au/world/2026/12/04/eisenkot-poised-oust-netanyahu-israeli-pm)
-- [Promoting digitalisation and attracting private capital in Mekong Subregion cooperation](https://en.nhandan.vn/promoting-digitalisation-and-attracting-private-capital-in-mekong-subregion-cooperation-post169961.html)
-- [OpenAI rolls out its always-on agent, Dots, to more users](https://www.thestar.com.my/tech/tech-news/2026/12/04/openai-rolls-out-its-always-on-agent-dots-to-more-users)
-- [Year Ender 2026: AI समिट से भारत को मिले 20 हजार नए GPU, 250 अरब डॉलर का निवेश और स्वदेशी AI मॉडल की सौगात](https://navbharatlive.com/technology/year-ender-2026-india-gains-20000-new-gpus-250-billion-in-investments-ai-summit-srs13)
+- [10% upside in 2027? Where to put $10K now](https://www.thestreet.com/video/10-upsides-in-2027-where-to-put-10k-now)
+- [DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://www.itsecuritynews.info/doj-issues-guidance-on-corporate-use-of-ai-saying-it-will-not-be-a-general-regulator-of-deployment/)
+- [Is AMD Stock a Buy Right Now?](https://www.fool.com/investing/2026/12/04/is-amd-stock-a-buy-right-now/)
+- [Wary of AI](https://www.castanet.net/news/Letters/640069/Wary-of-AI)
+- [News Corp, Brave Settle AI Scraping Lawsuit After $150,000-Per-Article Threat](https://hoodline.com/2026/12/news-corp-brave-settle-ai-scraping-lawsuit-after-150-000-per-article-threat/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
