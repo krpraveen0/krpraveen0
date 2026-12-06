@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [10% upside in 2027? Where to put $10K now](https://www.thestreet.com/video/10-upsides-in-2027-where-to-put-10k-now)
-- [DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://www.itsecuritynews.info/doj-issues-guidance-on-corporate-use-of-ai-saying-it-will-not-be-a-general-regulator-of-deployment/)
-- [Is AMD Stock a Buy Right Now?](https://www.fool.com/investing/2026/12/04/is-amd-stock-a-buy-right-now/)
-- [Wary of AI](https://www.castanet.net/news/Letters/640069/Wary-of-AI)
-- [News Corp, Brave Settle AI Scraping Lawsuit After $150,000-Per-Article Threat](https://hoodline.com/2026/12/news-corp-brave-settle-ai-scraping-lawsuit-after-150-000-per-article-threat/)
+- [Teads cuts 17% of workforce as debt and declining revenue deepen crisis](https://www.calcalistech.com/ctechnews/article/qjhufnzjx)
+- [Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang](https://www.whec.com/ap-top-news/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/)
+- [Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines](https://www.whec.com/ap-top-news/trump-highlights-jobs-tied-to-ai-boom-in-arizona-after-a-week-of-bruising-nvidia-headlines/)
+- [Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week](https://www.whec.com/ap-top-news/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/)
+- [King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI](https://www.whec.com/ap-top-news/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
