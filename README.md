@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Teads cuts 17% of workforce as debt and declining revenue deepen crisis](https://www.calcalistech.com/ctechnews/article/qjhufnzjx)
-- [Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang](https://www.whec.com/ap-top-news/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/)
-- [Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines](https://www.whec.com/ap-top-news/trump-highlights-jobs-tied-to-ai-boom-in-arizona-after-a-week-of-bruising-nvidia-headlines/)
-- [Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week](https://www.whec.com/ap-top-news/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/)
-- [King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI](https://www.whec.com/ap-top-news/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/)
+- [UK risks falling behind in global AI race if development slows: Business secretary](https://www.aa.com.tr/en/europe/uk-risks-falling-behind-in-global-ai-race-if-development-slows-business-secretary/4149783)
+- [Ynon Kreiz takes on $6 billion cost-cutting challenge at Skydance](https://www.business-standard.com/world-news/ynon-kreiz-takes-on-6-billion-cost-cutting-challenge-at-skydance-126120600882_1.html)
+- [Faculty development programme on research methodology begins at A N S College](https://timesofindia.indiatimes.com/city/patna/faculty-development-programme-on-research-methodology-begins-at-a-n-s-college/articleshow/136507564.cms)
+- [5 Ways Apple Products Changed In 2026](https://www.bgr.com/2334550/how-apple-products-changed-2026/)
+- [Springfield Thunderbirds host Girl Scout cookie season kickoff](https://www.wwlp.com/news/local-news/hampden-county/springfield-thunderbirds-host-girl-scout-cookie-season-kickoff/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
