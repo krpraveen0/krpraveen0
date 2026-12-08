@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [UK risks falling behind in global AI race if development slows: Business secretary](https://www.aa.com.tr/en/europe/uk-risks-falling-behind-in-global-ai-race-if-development-slows-business-secretary/4149783)
-- [Ynon Kreiz takes on $6 billion cost-cutting challenge at Skydance](https://www.business-standard.com/world-news/ynon-kreiz-takes-on-6-billion-cost-cutting-challenge-at-skydance-126120600882_1.html)
-- [Faculty development programme on research methodology begins at A N S College](https://timesofindia.indiatimes.com/city/patna/faculty-development-programme-on-research-methodology-begins-at-a-n-s-college/articleshow/136507564.cms)
-- [5 Ways Apple Products Changed In 2026](https://www.bgr.com/2334550/how-apple-products-changed-2026/)
-- [Springfield Thunderbirds host Girl Scout cookie season kickoff](https://www.wwlp.com/news/local-news/hampden-county/springfield-thunderbirds-host-girl-scout-cookie-season-kickoff/)
+- [Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/)
+- [Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns](https://www.bnnbloomberg.ca/business/technology/2026/12/07/nvidia-ceo-jensen-huang-will-face-another-congressional-panel-as-lawmakers-press-security-concerns/)
+- [Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns](https://www.ctvnews.ca/sci-tech/article/nvidia-ceo-jensen-huang-will-face-another-congressional-panel-as-lawmakers-press-security-concerns/)
+- [Sam Altman Is Having Second Thoughts About AI Acceleration: ‘I’m a Little Worried’](https://biztoc.com/x/e95d8c3642c5d791)
+- [AI advances add urgency to efforts to strengthen the internet’s security](https://news4sanantonio.com/news/nation-world/ai-advances-add-urgency-to-efforts-to-strengthen-the-internets-security-encryption-quantum-computing-cryptography)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
