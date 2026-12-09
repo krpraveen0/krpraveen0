@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/)
-- [Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns](https://www.bnnbloomberg.ca/business/technology/2026/12/07/nvidia-ceo-jensen-huang-will-face-another-congressional-panel-as-lawmakers-press-security-concerns/)
-- [Nvidia CEO Jensen Huang will face another congressional panel as lawmakers press security concerns](https://www.ctvnews.ca/sci-tech/article/nvidia-ceo-jensen-huang-will-face-another-congressional-panel-as-lawmakers-press-security-concerns/)
-- [Sam Altman Is Having Second Thoughts About AI Acceleration: ‘I’m a Little Worried’](https://biztoc.com/x/e95d8c3642c5d791)
-- [AI advances add urgency to efforts to strengthen the internet’s security](https://news4sanantonio.com/news/nation-world/ai-advances-add-urgency-to-efforts-to-strengthen-the-internets-security-encryption-quantum-computing-cryptography)
+- [AI slipping beyond human control: Microsoft president](https://www.kyfreepress.com.au/world/ai-slipping-beyond-human-control-microsoft-president/)
+- [DOJ issues guidance on evaluating corporate security controls in AI misconduct cases](https://completeaitraining.com/news/doj-issues-guidance-on-evaluating-corporate-security/)
+- [GSAM 2027 outlook: risk must clear a higher bar, with three threats that could trip it](https://investinglive.com/stocks/gsam-2027-outlook-risk-must-clear-a-higher-bar-with-three-threats-that-could-trip-it/)
+- [Anthropic restricts Claude’s cryptography work as concerns mount over AI’s rapid development](https://wsvn.com/news/us-world/microsoft-president-urges-ai-limits/)
+- [Feature: Turning gestures into words: Tanzanian youths innovate to bridge communication gaps](https://english.news.cn/20261209/f8f37abc557b4ba381853c4580ef8a1a/c.html)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
