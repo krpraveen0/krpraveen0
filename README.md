@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [AI slipping beyond human control: Microsoft president](https://www.kyfreepress.com.au/world/ai-slipping-beyond-human-control-microsoft-president/)
-- [DOJ issues guidance on evaluating corporate security controls in AI misconduct cases](https://completeaitraining.com/news/doj-issues-guidance-on-evaluating-corporate-security/)
-- [GSAM 2027 outlook: risk must clear a higher bar, with three threats that could trip it](https://investinglive.com/stocks/gsam-2027-outlook-risk-must-clear-a-higher-bar-with-three-threats-that-could-trip-it/)
-- [Anthropic restricts Claude’s cryptography work as concerns mount over AI’s rapid development](https://wsvn.com/news/us-world/microsoft-president-urges-ai-limits/)
-- [Feature: Turning gestures into words: Tanzanian youths innovate to bridge communication gaps](https://english.news.cn/20261209/f8f37abc557b4ba381853c4580ef8a1a/c.html)
+- [How to get a Fornax Alliance Joker Card in Warframe](https://www.shacknews.com/article/151594/how-to-get-a-fornax-alliance-joker-card-in-warframe)
+- [The first AI crisis is here, quicker than you thought and worse than you feared](https://www.crikey.com.au/2026/12/10/cyberattack-artificial-intelligence-hacking-ai-crisis/)
+- [AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says](https://www.wbal.com/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says)
+- [Epic Games is going all in on AI, whether ‘Fortnite' players like it or not](https://www.nbcchicago.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/4027527/)
+- [Epic Games is going all in on AI, whether ‘Fortnite' players like it or not](https://www.nbcmiami.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/3898317/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
