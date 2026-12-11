@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [How to get a Fornax Alliance Joker Card in Warframe](https://www.shacknews.com/article/151594/how-to-get-a-fornax-alliance-joker-card-in-warframe)
-- [The first AI crisis is here, quicker than you thought and worse than you feared](https://www.crikey.com.au/2026/12/10/cyberattack-artificial-intelligence-hacking-ai-crisis/)
-- [AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says](https://www.wbal.com/cyberattacks-hit-at-least-17-states-unemployment-systems-prompting-7-to-take-portals-offline-ap-source-says)
-- [Epic Games is going all in on AI, whether ‘Fortnite' players like it or not](https://www.nbcchicago.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/4027527/)
-- [Epic Games is going all in on AI, whether ‘Fortnite' players like it or not](https://www.nbcmiami.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/3898317/)
+- [AI campaign ads test new laws in Washington, Oregon](https://www.kuow.org/elections/2026-12-10/ai-campaign-ads-test-new-laws-in-washington-oregon)
+- [Five flashpoints looming over Trump's G20 summit](https://www.bangkokpost.com/world/3370514/five-flashpoints-looming-over-trumps-g20-summit)
+- [Asian Markets Sink As Data Centre Financing Concerns Hit AI Stocks](https://www.businesstoday.com.my/2026/12/11/asian-markets-sink-as-data-centre-financing-concerns-hit-ai-stocks/)
+- [Day in Photos: Storm Damage in Paraguay, Vietnam International Defense Expo, and California Bird Rescue](https://www.theepochtimes.com/article/day-in-photos-storm-damage-in-paraguay-vietnam-international-defense-expo-and-california-bird-rescue-6135504)
+- [Foreign travelers may soon use autogates at Ho Chi Minh City airport for entry, exit](https://news.tuoitre.vn/foreign-travellers-may-soon-use-autogates-at-ho-chi-minh-city-airport-for-entry-exit-103261210230020815.htm)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
