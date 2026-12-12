@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [AI campaign ads test new laws in Washington, Oregon](https://www.kuow.org/elections/2026-12-10/ai-campaign-ads-test-new-laws-in-washington-oregon)
-- [Five flashpoints looming over Trump's G20 summit](https://www.bangkokpost.com/world/3370514/five-flashpoints-looming-over-trumps-g20-summit)
-- [Asian Markets Sink As Data Centre Financing Concerns Hit AI Stocks](https://www.businesstoday.com.my/2026/12/11/asian-markets-sink-as-data-centre-financing-concerns-hit-ai-stocks/)
-- [Day in Photos: Storm Damage in Paraguay, Vietnam International Defense Expo, and California Bird Rescue](https://www.theepochtimes.com/article/day-in-photos-storm-damage-in-paraguay-vietnam-international-defense-expo-and-california-bird-rescue-6135504)
-- [Foreign travelers may soon use autogates at Ho Chi Minh City airport for entry, exit](https://news.tuoitre.vn/foreign-travellers-may-soon-use-autogates-at-ho-chi-minh-city-airport-for-entry-exit-103261210230020815.htm)
+- [Trump orders to hunt down cyber vulnerabilities amid AI-fueled risks](https://www.thedailystar.net/news/world/news/trump-orders-hunt-down-cyber-vulnerabilities-amid-ai-fueled-risks-4358781)
+- [Breaking Bitcoin requires computing power that doesn’t exist yet](https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077)
+- [Dallas Cowboys cheerleaders make major legal move to protect iconic Christmas uniforms as AI-generated content raises concerns](https://timesofindia.indiatimes.com/sports/nfl/news/dallas-cowboys-cheerleaders-make-major-legal-move-to-protect-iconic-christmas-uniforms-as-ai-generated-content-raises-concerns/articleshow/136670546.cms)
+- [Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack](https://abc7.com/post/celebrities-politicians-tech-leaders-including-angelina-jolie-bill-gates-appear-have-been-caught-passport-hack/20149808/)
+- [Ho Chi Minh City aims to become dynamic, innovative, sustainable learning city](https://en.sggp.org.vn/ho-chi-minh-city-aims-to-become-dynamic-innovative-sustainable-learning-city-post131598.html)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
