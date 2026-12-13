@@ -4,7 +4,7 @@
 
 ### Hi there <img src="media/wave.gif" width="30" alt="wave">
 <!-- INTRO-START -->
-I am a Full-Stack Software Engineer with 7.3 years of experience in designing and developing scalable applications using Java, Python, and JavaScript. My expertise spans backend frameworks like Django, Flask, FastAPI, Express, Nest.js, and Spring Boot, as well as modern frontend technologies such as React and Next.js. Additionally, I have deep knowledge of SQL (MySQL, PostgreSQL) and NoSQL (MongoDB, DynamoDB) databases, along with cloud computing, primarily on AWS.
+I am a Full-Stack Software Engineer with 7.4 years of experience in designing and developing scalable applications using Java, Python, and JavaScript. My expertise spans backend frameworks like Django, Flask, FastAPI, Express, Nest.js, and Spring Boot, as well as modern frontend technologies such as React and Next.js. Additionally, I have deep knowledge of SQL (MySQL, PostgreSQL) and NoSQL (MongoDB, DynamoDB) databases, along with cloud computing, primarily on AWS.
 
 I started my career at Startup as a solo software engineer, where I got opportunity to design, develop and deploy my first application to production, gaining valuable experience in product development from the ground up. Currently, at J.P. Morgan, I am actively contributing to AI/ML projects alongside full-stack development, enhancing my skills in machine learning integration into real-world applications.
 
@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Trump orders to hunt down cyber vulnerabilities amid AI-fueled risks](https://www.thedailystar.net/news/world/news/trump-orders-hunt-down-cyber-vulnerabilities-amid-ai-fueled-risks-4358781)
-- [Breaking Bitcoin requires computing power that doesn’t exist yet](https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077)
-- [Dallas Cowboys cheerleaders make major legal move to protect iconic Christmas uniforms as AI-generated content raises concerns](https://timesofindia.indiatimes.com/sports/nfl/news/dallas-cowboys-cheerleaders-make-major-legal-move-to-protect-iconic-christmas-uniforms-as-ai-generated-content-raises-concerns/articleshow/136670546.cms)
-- [Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack](https://abc7.com/post/celebrities-politicians-tech-leaders-including-angelina-jolie-bill-gates-appear-have-been-caught-passport-hack/20149808/)
-- [Ho Chi Minh City aims to become dynamic, innovative, sustainable learning city](https://en.sggp.org.vn/ho-chi-minh-city-aims-to-become-dynamic-innovative-sustainable-learning-city-post131598.html)
+- [Charting the global economy: Fed signals more rate hikes in 2027](https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-the-global-economy-fed-signals-more-rate-hikes-in-2027/articleshow/136694111.cms)
+- [This Is Why They Are Pushing Regulation And Control](https://cdm.press/news/business/2026/12/12/this-is-why-they-are-pushing-regulation-and-control/)
+- [NPO rejects Journalism Bill, warns against state licensing of journalists](https://thesun.ng/npo-rejects-journalism-bill-warns-against-state-licensing-of-journalists/)
+- [Woolworths shortage warning as firms battle cyber surge](https://www.armidaleexpress.com.au/story/9407950/woolworths-shortage-warning-as-firms-battle-cyber-surge/?src=rss)
+- [Woolworths shortage warning as firms battle cyber surge](https://www.therural.com.au/story/9407950/woolworths-shortage-warning-as-firms-battle-cyber-surge/?src=rss)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
