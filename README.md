@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Charting the global economy: Fed signals more rate hikes in 2027](https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-the-global-economy-fed-signals-more-rate-hikes-in-2027/articleshow/136694111.cms)
-- [This Is Why They Are Pushing Regulation And Control](https://cdm.press/news/business/2026/12/12/this-is-why-they-are-pushing-regulation-and-control/)
-- [NPO rejects Journalism Bill, warns against state licensing of journalists](https://thesun.ng/npo-rejects-journalism-bill-warns-against-state-licensing-of-journalists/)
-- [Woolworths shortage warning as firms battle cyber surge](https://www.armidaleexpress.com.au/story/9407950/woolworths-shortage-warning-as-firms-battle-cyber-surge/?src=rss)
-- [Woolworths shortage warning as firms battle cyber surge](https://www.therural.com.au/story/9407950/woolworths-shortage-warning-as-firms-battle-cyber-surge/?src=rss)
+- [The Missing Link in Nepal's Investment Promotion](https://myrepublica.nagariknetwork.com/news/the-missing-link-in-nepals-investment-promotion-96-84.html)
+- [Tycoon Premji's Family Office Bets on Infrastructure Assets](https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets)
+- [Karnataka CM DK Shivakumar Arrives in Delhi for Pre-Budget Meeting with Nirmala Sitharaman](https://www.lokmattimes.com/politics/karnataka-cm-dk-shivakumar-arrives-in-delhi-for-pre-budget-meeting-with-nirmala-sitharaman-a001-w01/)
+- [BT Big Story: India's technology boom has yet to broaden its profit base](https://www.businesstoday.in/latest/corporate/story/bt-big-story-indias-technology-boom-has-yet-to-broaden-its-profit-base-572981-2026-12-14)
+- [After $10b in big-tech deals, govt's digital chief delivers a stunning U-turn](https://www.canberratimes.com.au/story/9406355/dta-chief-urges-federal-agencies-to-back-australian-tech-firms/?src=rss)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
