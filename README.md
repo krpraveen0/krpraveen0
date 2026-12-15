@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [The Missing Link in Nepal's Investment Promotion](https://myrepublica.nagariknetwork.com/news/the-missing-link-in-nepals-investment-promotion-96-84.html)
-- [Tycoon Premji's Family Office Bets on Infrastructure Assets](https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets)
-- [Karnataka CM DK Shivakumar Arrives in Delhi for Pre-Budget Meeting with Nirmala Sitharaman](https://www.lokmattimes.com/politics/karnataka-cm-dk-shivakumar-arrives-in-delhi-for-pre-budget-meeting-with-nirmala-sitharaman-a001-w01/)
-- [BT Big Story: India's technology boom has yet to broaden its profit base](https://www.businesstoday.in/latest/corporate/story/bt-big-story-indias-technology-boom-has-yet-to-broaden-its-profit-base-572981-2026-12-14)
-- [After $10b in big-tech deals, govt's digital chief delivers a stunning U-turn](https://www.canberratimes.com.au/story/9406355/dta-chief-urges-federal-agencies-to-back-australian-tech-firms/?src=rss)
+- [One patient One record: The future of healthcare - BW Healthcare World](https://www.bwhealthcareworld.com/article/one-patient-one-record-the-future-of-healthcare-178320)
+- [Global High Performance Computing for Automotive Market – Professional Survey Report 2026–2034](http://prsync.com/htf-market-intelligence-consulting-private-limited/global-high-performance-computing-for-automotive-market--professional-survey-report--5213430/)
+- [Why Are China’s Exports Booming Despite Trump’s Tariffs? What Is Beijing Selling To The World?](https://www.news18.com/explainers/why-are-chinas-exports-booming-despite-trumps-tariffs-what-is-beijing-selling-to-the-world-shil-ws-l-10467552.html)
+- [India-US breakthrough, EU takes on Putin: 5 big takeaways from day 1 of the G20 Summit in Florida](https://www.hindustantimes.com/world-news/india-us-tradebreakthrough-eu-takes-on-putin-5-big-takeaways-from-day-1-of-the-g20-summit-in-florida-101797311531192.html)
+- [PPC: AI and new services to deliver personalised customer experience](https://www.naftemporiki.gr/english/2203098/ppc-ai-and-new-services-to-deliver-personalised-customer-experience/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
