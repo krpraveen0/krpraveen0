@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [One patient One record: The future of healthcare - BW Healthcare World](https://www.bwhealthcareworld.com/article/one-patient-one-record-the-future-of-healthcare-178320)
-- [Global High Performance Computing for Automotive Market – Professional Survey Report 2026–2034](http://prsync.com/htf-market-intelligence-consulting-private-limited/global-high-performance-computing-for-automotive-market--professional-survey-report--5213430/)
-- [Why Are China’s Exports Booming Despite Trump’s Tariffs? What Is Beijing Selling To The World?](https://www.news18.com/explainers/why-are-chinas-exports-booming-despite-trumps-tariffs-what-is-beijing-selling-to-the-world-shil-ws-l-10467552.html)
-- [India-US breakthrough, EU takes on Putin: 5 big takeaways from day 1 of the G20 Summit in Florida](https://www.hindustantimes.com/world-news/india-us-tradebreakthrough-eu-takes-on-putin-5-big-takeaways-from-day-1-of-the-g20-summit-in-florida-101797311531192.html)
-- [PPC: AI and new services to deliver personalised customer experience](https://www.naftemporiki.gr/english/2203098/ppc-ai-and-new-services-to-deliver-personalised-customer-experience/)
+- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.reporterherald.com/2026/12/15/g20-summit-takeaways/)
+- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.bostonherald.com/2026/12/15/g20-summit-takeaways/)
+- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.timescall.com/2026/12/15/g20-summit-takeaways/)
+- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.fortmorgantimes.com/2026/12/15/g20-summit-takeaways/)
+- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.troyrecord.com/2026/12/15/g20-summit-takeaways/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
