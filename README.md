@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.reporterherald.com/2026/12/15/g20-summit-takeaways/)
-- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.bostonherald.com/2026/12/15/g20-summit-takeaways/)
-- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.timescall.com/2026/12/15/g20-summit-takeaways/)
-- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.fortmorgantimes.com/2026/12/15/g20-summit-takeaways/)
-- [G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance](https://www.troyrecord.com/2026/12/15/g20-summit-takeaways/)
+- [Holman invests in Dusty Robotics, enters fleet management, leasing agreement](https://www.constructiondive.com/news/holman-invests-dusty-robotics-fleet-management-ai/885967/)
+- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.mankatofreepress.com/news/state_national_news/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_30dcfe51-842f-5318-b949-bbd1c16cb1e1.html)
+- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.starbeacon.com/region/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_1afa4f09-3fc1-5c34-acda-594168441749.html)
+- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.idahostatejournal.com/news/national/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_b9a39c3a-2c08-519d-a69a-f7d120a4edb1.html)
+- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.bdtonline.com/news/nation_world/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_398e5005-1d26-5af5-8cfe-76c3d2d2d645.html)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
