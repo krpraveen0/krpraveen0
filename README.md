@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Holman invests in Dusty Robotics, enters fleet management, leasing agreement](https://www.constructiondive.com/news/holman-invests-dusty-robotics-fleet-management-ai/885967/)
-- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.mankatofreepress.com/news/state_national_news/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_30dcfe51-842f-5318-b949-bbd1c16cb1e1.html)
-- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.starbeacon.com/region/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_1afa4f09-3fc1-5c34-acda-594168441749.html)
-- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.idahostatejournal.com/news/national/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_b9a39c3a-2c08-519d-a69a-f7d120a4edb1.html)
-- [Four states sue AI companies to require safety measures before release of ‘high-risk’ models](https://www.bdtonline.com/news/nation_world/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/article_398e5005-1d26-5af5-8cfe-76c3d2d2d645.html)
+- [Analyzing Innodata (NASDAQ:INOD) and Huron Consulting Group (NASDAQ:HURN)](https://www.dailypolitical.com/2026/12/17/analyzing-innodata-nasdaqinod-and-huron-consulting-group-nasdaqhurn.html)
+- [Bringing AI to rural Alberta](https://panow.com/2026/12/17/bringing-ai-to-rural-alberta/)
+- [Five Healthcare Trends That Could Transform Patient Care in 2027](https://www.miragenews.com/five-healthcare-trends-that-could-transform-1796785/)
+- [Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval](https://ca.finance.yahoo.com/news/gas-pipe-oracle-openai-mexico-155812814.html)
+- [Kuwait News turns 20 with a bold new digital identity](https://kuwaittimes.com/article/55726/kuwait/other-news/kuwait-news-turns-20-with-a-bold-new-digital-identity/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
