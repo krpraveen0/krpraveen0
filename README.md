@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Analyzing Innodata (NASDAQ:INOD) and Huron Consulting Group (NASDAQ:HURN)](https://www.dailypolitical.com/2026/12/17/analyzing-innodata-nasdaqinod-and-huron-consulting-group-nasdaqhurn.html)
-- [Bringing AI to rural Alberta](https://panow.com/2026/12/17/bringing-ai-to-rural-alberta/)
-- [Five Healthcare Trends That Could Transform Patient Care in 2027](https://www.miragenews.com/five-healthcare-trends-that-could-transform-1796785/)
-- [Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval](https://ca.finance.yahoo.com/news/gas-pipe-oracle-openai-mexico-155812814.html)
-- [Kuwait News turns 20 with a bold new digital identity](https://kuwaittimes.com/article/55726/kuwait/other-news/kuwait-news-turns-20-with-a-bold-new-digital-identity/)
+- [Vasant Kunj police station gets a skill centre as L-G flags off Skills on Wheels and e-Pathshala](https://www.didnews.in/delhi-ncr/vasant-kunj-police-skill-centre/)
+- [Japan adopts security strategy to boost the country's defense capability and weapons industry](http://www.nashvilleledger.com/editorial/Article.aspx?id=211509)
+- [Developer Evaluation Platform Devint Goes Global With AI-Powered Performance Scores](https://www.einpresswire.com/article/963561714/developer-evaluation-platform-devint-goes-global-with-ai-powered-performance-scores)
+- [AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal](https://www.thehour.com/business/article/ai-s-turbulent-2026-rogue-agents-an-22587773.php)
+- [AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal](https://www.greenwichtime.com/business/article/ai-s-turbulent-2026-rogue-agents-an-22587773.php)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
