@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Vasant Kunj police station gets a skill centre as L-G flags off Skills on Wheels and e-Pathshala](https://www.didnews.in/delhi-ncr/vasant-kunj-police-skill-centre/)
-- [Japan adopts security strategy to boost the country's defense capability and weapons industry](http://www.nashvilleledger.com/editorial/Article.aspx?id=211509)
-- [Developer Evaluation Platform Devint Goes Global With AI-Powered Performance Scores](https://www.einpresswire.com/article/963561714/developer-evaluation-platform-devint-goes-global-with-ai-powered-performance-scores)
-- [AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal](https://www.thehour.com/business/article/ai-s-turbulent-2026-rogue-agents-an-22587773.php)
-- [AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal](https://www.greenwichtime.com/business/article/ai-s-turbulent-2026-rogue-agents-an-22587773.php)
+- [Progressives push robot taxes that could backfire](https://libertyunyielding.com/2026/12/19/progressives-push-robot-taxes-that-could-backfire/)
+- [US Judge Orders 2027 Green Card Lottery Registration to Open Within 30 Days](https://www.lokmattimes.com/international/us-judge-orders-2027-green-card-lottery-registration-to-open-within-30-days-a001-w02/)
+- [CLAT 2027 Result Draws Flak Over AI Paper Claims, Score Inflation Concerns](https://www.ndtv.com/education/clat-2027-result-grievance-panel-set-up-ai-generated-paper-claims-8-500-score-above-100-12488129)
+- [ISL 2026-27: Shillong Lajong come from behind twice to hold Gokulam Kerala](https://www.lokmattimes.com/other-sports/isl-2026-27-shillong-lajong-come-from-behind-twice-to-hold-gokulam-kerala-a001-w02/)
+- [UPSC Weekly Current Affairs Quiz (December 13 – December 19): 10 key questions with detailed answers for Prelims 2027](https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-weekly-current-affairs-quiz-december-13-december-19-11013040/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
