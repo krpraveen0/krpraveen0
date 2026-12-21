@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Progressives push robot taxes that could backfire](https://libertyunyielding.com/2026/12/19/progressives-push-robot-taxes-that-could-backfire/)
-- [US Judge Orders 2027 Green Card Lottery Registration to Open Within 30 Days](https://www.lokmattimes.com/international/us-judge-orders-2027-green-card-lottery-registration-to-open-within-30-days-a001-w02/)
-- [CLAT 2027 Result Draws Flak Over AI Paper Claims, Score Inflation Concerns](https://www.ndtv.com/education/clat-2027-result-grievance-panel-set-up-ai-generated-paper-claims-8-500-score-above-100-12488129)
-- [ISL 2026-27: Shillong Lajong come from behind twice to hold Gokulam Kerala](https://www.lokmattimes.com/other-sports/isl-2026-27-shillong-lajong-come-from-behind-twice-to-hold-gokulam-kerala-a001-w02/)
-- [UPSC Weekly Current Affairs Quiz (December 13 – December 19): 10 key questions with detailed answers for Prelims 2027](https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-weekly-current-affairs-quiz-december-13-december-19-11013040/)
+- [China maps out family education development for next five years](https://www.manilatimes.net/2026/12/21/opinion/china-maps-out-family-education-development-for-next-five-years/2494993)
+- [Young people fear AI is taking their jobs, reveal studies](https://kuwaittimes.com/article/55862/business/young-people-fear-ai-is-taking-their-jobs-reveal-studies/)
+- [Keshav Maharaj opens up on Durban roots, new chapter with Pretoria Capitals in SA20](https://www.lokmattimes.com/cricket/news/keshav-maharaj-opens-up-on-durban-roots-new-chapter-with-pretoria-capitals-in-sa20-a001-w01/)
+- [Bigg Boss 20: Qazi Touqeer's Brother Hints at 'Upsetting News' Ahead of Grand Finale, Leaves Fans Worried](https://www.lokmattimes.com/entertainment/bigg-boss-20-qazi-touqeers-brother-hints-at-upsetting-news-ahead-of-grand-finale-leaves-fans-worried-a001-w01/)
+- [FM Sitharaman to move GST and Corporate Laws amendment bills on opening day of Winter Session](https://www.lokmattimes.com/national/fm-sitharaman-to-move-gst-and-corporate-laws-amendment-bills-on-opening-day-of-winter-session-a001-w02/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
