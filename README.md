@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [China maps out family education development for next five years](https://www.manilatimes.net/2026/12/21/opinion/china-maps-out-family-education-development-for-next-five-years/2494993)
-- [Young people fear AI is taking their jobs, reveal studies](https://kuwaittimes.com/article/55862/business/young-people-fear-ai-is-taking-their-jobs-reveal-studies/)
-- [Keshav Maharaj opens up on Durban roots, new chapter with Pretoria Capitals in SA20](https://www.lokmattimes.com/cricket/news/keshav-maharaj-opens-up-on-durban-roots-new-chapter-with-pretoria-capitals-in-sa20-a001-w01/)
-- [Bigg Boss 20: Qazi Touqeer's Brother Hints at 'Upsetting News' Ahead of Grand Finale, Leaves Fans Worried](https://www.lokmattimes.com/entertainment/bigg-boss-20-qazi-touqeers-brother-hints-at-upsetting-news-ahead-of-grand-finale-leaves-fans-worried-a001-w01/)
-- [FM Sitharaman to move GST and Corporate Laws amendment bills on opening day of Winter Session](https://www.lokmattimes.com/national/fm-sitharaman-to-move-gst-and-corporate-laws-amendment-bills-on-opening-day-of-winter-session-a001-w02/)
+- [Why AI agent creating itself a ‘daughter’ should worry us all, according to experts](https://inews.co.uk/news/ai-agent-daughter-worry-experts-4997824)
+- [How Quick Commerce is Reshaping India’s Retail and FMCG](https://industrywired.com/business/how-quick-commerce-is-reshaping-indias-retail-and-fmcg-12934468)
+- [Beyond single-axis joints: How spherical joints could transform humanoid robotics](https://roboticsandautomationnews.com/2026/12/21/beyond-single-axis-joints-how-spherical-joints-could-transform-humanoid-robotics/109178/)
+- [Nvidia backs Israeli plans to double Jewish population near Gaza](https://www.newarab.com/news/nvidia-backs-israeli-plans-double-jewish-population-near-gaza)
+- [2027 healthtech predictions: AI moves from promise to proof](https://techinformed.com/2027-healthtech-predictions-ai-moves-from-promise-to-proof/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
