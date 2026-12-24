@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [The Legend of Zelda live-action film trailer unveiled, Link and Princess Zelda unite to battle Ganondorf](https://www.lokmattimes.com/entertainment/the-legend-of-zelda-live-action-film-trailer-unveiled-link-and-princess-zelda-unite-to-battle-ganondorf-a001-w01/)
-- [KIYG 2026: President Droupadi Murmu Graces Closing Ceremony, Maharashtra Champions for Fourth Straight Time](https://www.lokmattimes.com/other-sports/kiyg-2026-president-droupadi-murmu-graces-closing-ceremony-maharashtra-champions-for-fourth-straight-time-a001-w02/)
-- [Heavy Rush Continues at Sabarimala Amid Traffic Congestion; Kerala HC Suspends Spot Booking From Dec 25](https://www.lokmattimes.com/national/heavy-rush-continues-at-sabarimala-amid-traffic-congestion-kerala-hc-suspends-spot-booking-from-dec-25-a001-w01/)
-- [Rahul Gandhi to visit Bengal's Asansol, blames Centre for coal mine deaths](https://www.lokmattimes.com/national/rahul-gandhi-to-visit-bengals-asansol-blames-centre-for-coal-mine-deaths-a001-w02/)
-- [83 teams, one relentless mission: G Kishan Reddy on Chinakuri mine rescue](https://www.lokmattimes.com/national/83-teams-one-relentless-mission-g-kishan-reddy-on-chinakuri-mine-rescue-a001-w01/)
+- [Saudi Arabia hosts Arab digital government talks](https://www.arabnews.pk/saudi-arabia/saudi-arabia-hosts-arab-digital-government-talks-3010889)
+- [Saudi Arabia hosts Arab digital government talks](https://www.arabnews.com/saudi-arabia/saudi-arabia-hosts-arab-digital-government-talks-3017519)
+- [Pabrik Makin Canggih, AI dan Robot Mulai Mengubah Wajah Industri Manufaktur](https://www.viva.co.id/bisnis/1952673-pabrik-makin-canggih-ai-dan-robot-mulai-mengubah-wajah-industri-manufaktur)
+- [Tech Mahindra Global India Book Prize Unveils its Inaugural Shortlist](https://www.webwire.com/ViewPressRel.asp?aId=365846)
+- [Stocks, Understanding the Basics](https://www.postindependent.com/adproof/stocks-understanding-the-basics/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
