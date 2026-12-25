@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Saudi Arabia hosts Arab digital government talks](https://www.arabnews.pk/saudi-arabia/saudi-arabia-hosts-arab-digital-government-talks-3010889)
-- [Saudi Arabia hosts Arab digital government talks](https://www.arabnews.com/saudi-arabia/saudi-arabia-hosts-arab-digital-government-talks-3017519)
-- [Pabrik Makin Canggih, AI dan Robot Mulai Mengubah Wajah Industri Manufaktur](https://www.viva.co.id/bisnis/1952673-pabrik-makin-canggih-ai-dan-robot-mulai-mengubah-wajah-industri-manufaktur)
-- [Tech Mahindra Global India Book Prize Unveils its Inaugural Shortlist](https://www.webwire.com/ViewPressRel.asp?aId=365846)
-- [Stocks, Understanding the Basics](https://www.postindependent.com/adproof/stocks-understanding-the-basics/)
+- [BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification](https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html)
+- [Meta ordered to halt sales of smart glasses in Netherlands](https://www.geo.tv/latest/696424-meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands)
+- [Been thinking' about....NC Senate campaign](https://www.ncspin.com/been-thinking-aboutnc-senate-campaign)
+- [Anmol Kharb and Dhruv Negi crowned singles champions at 88th Senior National Championships](https://www.lokmattimes.com/other-sports/anmol-kharb-and-dhruv-negi-crowned-singles-champions-at-88th-senior-national-championships-a001-w01/)
+- [Bank of Canada says there's enough cash to go around as withdrawal demand jumps](https://www.timminstoday.com/national-news/bank-of-canada-says-theres-enough-cash-to-go-around-as-withdrawal-demand-jumps-13170090)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
