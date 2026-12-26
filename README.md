@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification](https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html)
-- [Meta ordered to halt sales of smart glasses in Netherlands](https://www.geo.tv/latest/696424-meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands)
-- [Been thinking' about....NC Senate campaign](https://www.ncspin.com/been-thinking-aboutnc-senate-campaign)
-- [Anmol Kharb and Dhruv Negi crowned singles champions at 88th Senior National Championships](https://www.lokmattimes.com/other-sports/anmol-kharb-and-dhruv-negi-crowned-singles-champions-at-88th-senior-national-championships-a001-w01/)
-- [Bank of Canada says there's enough cash to go around as withdrawal demand jumps](https://www.timminstoday.com/national-news/bank-of-canada-says-theres-enough-cash-to-go-around-as-withdrawal-demand-jumps-13170090)
+- [10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble](https://www.insidermonkey.com/news/10-smartest-consumer-stocks-to-buy-as-tech-stocks-stumble-1879953/)
+- [Salem Man, 26, Accused Of Storing Child Abuse Images In Cloud Account](https://hoodline.com/2026/12/salem-man-26-accused-of-storing-child-abuse-images-in-cloud-account/)
+- [AIに頼りすぎた元Google社員がAIの代わりに答えたら質問が1時間5000件。人は何を聞いたか](https://joho-todai.com/ex-google-employee-ai-alternative-5000-questions-hour/)
+- [Marvel Comics Introduces Big Brother Sentinels Piloted by Religious Fanatics in X-Men #43](https://us.headtopics.com/news/marvel-comics-introduces-big-brother-sentinels-piloted-by-91038286)
+- [Pope prays for Christmas peace as Ukraine truce holds](https://thegoodmorning.net/archives/59855)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
