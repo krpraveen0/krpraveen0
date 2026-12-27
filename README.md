@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble](https://www.insidermonkey.com/news/10-smartest-consumer-stocks-to-buy-as-tech-stocks-stumble-1879953/)
-- [Salem Man, 26, Accused Of Storing Child Abuse Images In Cloud Account](https://hoodline.com/2026/12/salem-man-26-accused-of-storing-child-abuse-images-in-cloud-account/)
-- [AIに頼りすぎた元Google社員がAIの代わりに答えたら質問が1時間5000件。人は何を聞いたか](https://joho-todai.com/ex-google-employee-ai-alternative-5000-questions-hour/)
-- [Marvel Comics Introduces Big Brother Sentinels Piloted by Religious Fanatics in X-Men #43](https://us.headtopics.com/news/marvel-comics-introduces-big-brother-sentinels-piloted-by-91038286)
-- [Pope prays for Christmas peace as Ukraine truce holds](https://thegoodmorning.net/archives/59855)
+- [Mexico’s chip sector weighs AI demand and global supply-chain opportunities](https://completeaitraining.com/news/mexicos-chip-sector-weighs-ai-demand-and-global-supply/)
+- [GMP AI in 2026: The Rulebook Started to Arrive and the First Enforcement Landed](https://www.pharmtech.com/view/gmp-ai-in-2026-the-rulebook-started-to-arrive-and-the-first-enforcement-landed)
+- [“PR In AI Era Needs Truth”: 48th All India Public Relations Conference Held In Bhubaneswar](https://ommcomnews.com/odisha-news/pr-in-ai-era-needs-truth-48th-all-india-public-relations-conference-held-in-bhubaneswar/)
+- [Telangana's EAGLE Force named country's best anti-narcotics task force; drugs worth Rs 582.91 crore seized](https://www.lokmattimes.com/national/telanganas-eagle-force-named-countrys-best-anti-narcotics-task-force-drugs-worth-rs-58291-crore-seized-a001-w01/)
+- [Love the season’s spices? Here’s how to grow them at home](https://newspub.live/west/san-diego-ca/love-the-seasons-spices-heres-how-to-grow-them-at-home/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
