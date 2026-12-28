@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Mexico’s chip sector weighs AI demand and global supply-chain opportunities](https://completeaitraining.com/news/mexicos-chip-sector-weighs-ai-demand-and-global-supply/)
-- [GMP AI in 2026: The Rulebook Started to Arrive and the First Enforcement Landed](https://www.pharmtech.com/view/gmp-ai-in-2026-the-rulebook-started-to-arrive-and-the-first-enforcement-landed)
-- [“PR In AI Era Needs Truth”: 48th All India Public Relations Conference Held In Bhubaneswar](https://ommcomnews.com/odisha-news/pr-in-ai-era-needs-truth-48th-all-india-public-relations-conference-held-in-bhubaneswar/)
-- [Telangana's EAGLE Force named country's best anti-narcotics task force; drugs worth Rs 582.91 crore seized](https://www.lokmattimes.com/national/telanganas-eagle-force-named-countrys-best-anti-narcotics-task-force-drugs-worth-rs-58291-crore-seized-a001-w01/)
-- [Love the season’s spices? Here’s how to grow them at home](https://newspub.live/west/san-diego-ca/love-the-seasons-spices-heres-how-to-grow-them-at-home/)
+- [Bhiwandi: Poet Dr Sadanand Patil Releases 50 Books Simultaneously, Earns Recognition From OMG World Records](https://www.freepressjournal.in/mumbai/bhiwandi-poet-dr-sadanand-patil-releases-50-books-simultaneously-earns-recognition-from-omg-world-records)
+- [Every Phase 6 Movie & TV Series So Far Ranked, Including Avengers: Doomsday](https://screenrant.com/marvel-cinematic-universe-phase-6-movie-tv-series-ranked-avengers-doomsday/)
+- [Moon May Be Hiding 100 Million Years of Exploding Stars, Study Claims](https://www.lokmattimes.com/technology/moon-may-be-hiding-100-million-years-of-exploding-stars-study-claims-a001-w01/)
+- [Will Expose Anti-Tribal Policies of Congress, Says Kiren Rijiju Ahead of Lok Sabha Discussion](https://www.lokmattimes.com/politics/will-expose-anti-tribal-policies-of-congress-says-kiren-rijiju-ahead-of-lok-sabha-discussion-a001-w01/)
+- [People voted for hard work: AAP's Lalit Mohan wins Chandigarh Ward 19 after repolling](https://www.lokmattimes.com/politics/people-voted-for-hard-work-aaps-lalit-mohan-wins-chandigarh-ward-19-after-repolling-a001-w01/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
