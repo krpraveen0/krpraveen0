@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Bhiwandi: Poet Dr Sadanand Patil Releases 50 Books Simultaneously, Earns Recognition From OMG World Records](https://www.freepressjournal.in/mumbai/bhiwandi-poet-dr-sadanand-patil-releases-50-books-simultaneously-earns-recognition-from-omg-world-records)
-- [Every Phase 6 Movie & TV Series So Far Ranked, Including Avengers: Doomsday](https://screenrant.com/marvel-cinematic-universe-phase-6-movie-tv-series-ranked-avengers-doomsday/)
-- [Moon May Be Hiding 100 Million Years of Exploding Stars, Study Claims](https://www.lokmattimes.com/technology/moon-may-be-hiding-100-million-years-of-exploding-stars-study-claims-a001-w01/)
-- [Will Expose Anti-Tribal Policies of Congress, Says Kiren Rijiju Ahead of Lok Sabha Discussion](https://www.lokmattimes.com/politics/will-expose-anti-tribal-policies-of-congress-says-kiren-rijiju-ahead-of-lok-sabha-discussion-a001-w01/)
-- [People voted for hard work: AAP's Lalit Mohan wins Chandigarh Ward 19 after repolling](https://www.lokmattimes.com/politics/people-voted-for-hard-work-aaps-lalit-mohan-wins-chandigarh-ward-19-after-repolling-a001-w01/)
+- [Tripura focusing on technology, AI to improve quality of education: CM Manik Saha](https://www.socialnews.xyz/2026/12/28/tripura-focusing-on-technology-ai-to-improve-quality-of-education-cm-manik-saha/)
+- [Governments urge citizens to stock up on food and cash amid rising cyberattacks](https://english.aaj.tv/news/330486796/governments-urge-citizens-to-stock-up-on-food-and-cash-amid-rising-cyberattacks)
+- [Looking back on 2026: New York politics enter uncharted territory](https://www.romesentinel.com/ce/news/looking-back-on-2026-new-york-politics-enter-uncharted-territory/article_7eb08bd4-bf0b-55b4-9cd2-fc996a3379de.html)
+- [Looking back on 2026: New York politics enter uncharted territory](https://www.thecentersquare.com/new_york/article_c1683fe7-0e05-403c-8bf1-198704e8cea5.html)
+- [US Tech Workers Skip Vacations Amid Job Security Fears and Productivity Demands](https://112.ua/en/tehnologicni-pracivniki-ssa-masovo-vidmovlautsa-vid-vidpustok-cerez-strah-vtrati-roboti-ta-tisk-produktivnosti-207663)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
