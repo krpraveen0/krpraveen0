@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Tripura focusing on technology, AI to improve quality of education: CM Manik Saha](https://www.socialnews.xyz/2026/12/28/tripura-focusing-on-technology-ai-to-improve-quality-of-education-cm-manik-saha/)
-- [Governments urge citizens to stock up on food and cash amid rising cyberattacks](https://english.aaj.tv/news/330486796/governments-urge-citizens-to-stock-up-on-food-and-cash-amid-rising-cyberattacks)
-- [Looking back on 2026: New York politics enter uncharted territory](https://www.romesentinel.com/ce/news/looking-back-on-2026-new-york-politics-enter-uncharted-territory/article_7eb08bd4-bf0b-55b4-9cd2-fc996a3379de.html)
-- [Looking back on 2026: New York politics enter uncharted territory](https://www.thecentersquare.com/new_york/article_c1683fe7-0e05-403c-8bf1-198704e8cea5.html)
-- [US Tech Workers Skip Vacations Amid Job Security Fears and Productivity Demands](https://112.ua/en/tehnologicni-pracivniki-ssa-masovo-vidmovlautsa-vid-vidpustok-cerez-strah-vtrati-roboti-ta-tisk-produktivnosti-207663)
+- [Survey finds college students’ mental health improving, though needs remain high](https://www.smdp.com/survey-finds-college-students-mental-health-improving-though-needs-remain-high/)
+- [Project Cosmos brings new vision to former 3M site](https://communityimpact.com/lake-travis-westlake/development/project-cosmos-brings-new-vision-to-former-3m-site/)
+- [Trump to Return to Roots in 2027](https://www.dailysignal.com/2026/12/29/trump-to-return-to-roots-in-2027/)
+- [Andy Burnham's response to Trump's Cuba attack reveals his biggest diplomatic dilemma](https://www.express.co.uk/news/politics/2277715/andy-burnham-response-trumps-cuba)
+- [Chattanooga job seeker builds app to find work through Goodwill’s free AI training](https://www.timesfreepress.com/news/2026/dec/29/chattanooga-job-seeker-builds-app-to-find-work-through-goodwills-free-ai-training/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
