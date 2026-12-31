@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Survey finds college students’ mental health improving, though needs remain high](https://www.smdp.com/survey-finds-college-students-mental-health-improving-though-needs-remain-high/)
-- [Project Cosmos brings new vision to former 3M site](https://communityimpact.com/lake-travis-westlake/development/project-cosmos-brings-new-vision-to-former-3m-site/)
-- [Trump to Return to Roots in 2027](https://www.dailysignal.com/2026/12/29/trump-to-return-to-roots-in-2027/)
-- [Andy Burnham's response to Trump's Cuba attack reveals his biggest diplomatic dilemma](https://www.express.co.uk/news/politics/2277715/andy-burnham-response-trumps-cuba)
-- [Chattanooga job seeker builds app to find work through Goodwill’s free AI training](https://www.timesfreepress.com/news/2026/dec/29/chattanooga-job-seeker-builds-app-to-find-work-through-goodwills-free-ai-training/)
+- [SpaceX stock falls 3% as Anthropic cuts off Grok AI training access](https://invezz.com/news/2026/12/30/spacex-stock-falls-3-as-anthropic-cuts-off-grok-ai-training-access/)
+- [Shacknews Best Developer of 2026 - Rockstar Games](https://www.shacknews.com/article/151711/shacknews-best-developer-2026-rockstar-games)
+- [Marriott Lets AI Assign the Rooms. Next, It Wants to Sell the View](https://biztoc.com/x/da7c50130822431b)
+- [Car Dealers Learn AI Agents Drive Hard Bargains](https://biztoc.com/x/9fa7a4acae03f2de)
+- [Samsung and SK Hynix Shares Tumble as Investors Expect AI Buildout Slowdown](https://biztoc.com/x/294e1cf0436e9239)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
