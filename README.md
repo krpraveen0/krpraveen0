@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [SpaceX stock falls 3% as Anthropic cuts off Grok AI training access](https://invezz.com/news/2026/12/30/spacex-stock-falls-3-as-anthropic-cuts-off-grok-ai-training-access/)
-- [Shacknews Best Developer of 2026 - Rockstar Games](https://www.shacknews.com/article/151711/shacknews-best-developer-2026-rockstar-games)
-- [Marriott Lets AI Assign the Rooms. Next, It Wants to Sell the View](https://biztoc.com/x/da7c50130822431b)
-- [Car Dealers Learn AI Agents Drive Hard Bargains](https://biztoc.com/x/9fa7a4acae03f2de)
-- [Samsung and SK Hynix Shares Tumble as Investors Expect AI Buildout Slowdown](https://biztoc.com/x/294e1cf0436e9239)
+- [Map of States Declaring Cyber Emergencies as Virginia Warns of AI Threats](https://www.newsweek.com/map-states-cyber-emergencies-virginia-ai-threats-12906065)
+- [Wall Street's fear gauge flashes an eerie warning for 2027 as markets brace for turbulence: 'There is more pain to come'](https://www.dailymail.com/yourmoney/article-16403415/wall-street-vix-warning-markets-turbulence.html)
+- [Anthropic's New Year's resolution: Slow down AI if needed to stop hackers](https://ca.news.yahoo.com/anthropics-years-resolution-slow-down-172618610.html)
+- [Anthropic's New Year's resolution: Slow down AI if needed to stop hackers](https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss)
+- [Iranian Media Airs Apparent AI Video of Assassin Stalking Trump](https://www.breitbart.com/middle-east/2026/12/31/iranian-media-airs-apparent-ai-video-of-assassin-stalking-trump/)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
