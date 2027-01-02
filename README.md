@@ -15,11 +15,11 @@ I am passionate about mentorship and helping aspiring engineers and experienced 
 
 ## Latest AI News
 <!-- NEWS-START -->
-- [Map of States Declaring Cyber Emergencies as Virginia Warns of AI Threats](https://www.newsweek.com/map-states-cyber-emergencies-virginia-ai-threats-12906065)
-- [Wall Street's fear gauge flashes an eerie warning for 2027 as markets brace for turbulence: 'There is more pain to come'](https://www.dailymail.com/yourmoney/article-16403415/wall-street-vix-warning-markets-turbulence.html)
-- [Anthropic's New Year's resolution: Slow down AI if needed to stop hackers](https://ca.news.yahoo.com/anthropics-years-resolution-slow-down-172618610.html)
-- [Anthropic's New Year's resolution: Slow down AI if needed to stop hackers](https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss)
-- [Iranian Media Airs Apparent AI Video of Assassin Stalking Trump](https://www.breitbart.com/middle-east/2026/12/31/iranian-media-airs-apparent-ai-video-of-assassin-stalking-trump/)
+- [Another US state bans hotels from giving out mini shampoo bottles](https://www.independent.co.uk/bulletin/news/hotel-mini-bottle-ban-washington-state-law-b3111125.html)
+- [Russians and Ukrainians tell Meduza what they’ll do on the first day after the war](https://meduza.io/en/feature/2027/01/01/russians-and-ukrainians-tell-meduza-what-they-ll-do-on-the-first-day-after-the-war)
+- [Five ways smart manufacturing moved beyond the factory floor in 2026 - Manufacturing Today](https://manufacturing-today.com/tech-brief/smart-manufacturing-beyond-factory-floor-2026/)
+- [Mathocalypse: From the romantic era of mathematics to the industrial age](https://www.business-standard.com/opinion/columns/mathocalypse-from-the-romantic-era-of-mathematics-to-the-industrial-age-127010101091_1.html)
+- [FIFA, historic firsts and big projects shaped Georgia in 2026](https://www.fox5atlanta.com/news/fifa-historic-firsts-big-projects-shaped-georgia-2026)
 <!-- NEWS-END -->
 
 ## 🔧 Technologies & Tools
